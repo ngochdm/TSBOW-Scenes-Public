@@ -133,13 +133,13 @@ VIDEO_ID, SCENARIO, DAYTIME, WEATHER, SCALE, ROADTYPE, DURATION
 
 <!-- `videoID`, `scenario`, `daytime`, `weather`, `scale`, `roadtype`, `duration`. -->
 
-The filtering logic in `js/main.js` expects the same order:
+The filtering logic in `js/scene-filter.js` expects the same order:
 
 ```js
 const [videoID, scenario, daytime, weather, scale, roadtype, duration] = row;
 ```
 
-If the CSV structure changes, update the parsing logic in `js/main.js` accordingly.
+If the CSV structure changes, update the parsing logic in `js/scene-filter.js` accordingly.
 
 
 
