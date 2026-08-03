@@ -38,6 +38,20 @@ Light Colors in Figure Background
     Your Pink               #ffbdbd
 
 
+Light Theme UI Colors
+    Panel Background        #F4F7FB
+    Hover Blue              #E7F0FF
+    Image Placeholder       #E4EAF2
+    Panel Border            #CCD6E0
+    Table Border            #D9E0E7
+    Empty State Border      #9AAABD
+    Empty State Text        #526579
+    BibTeX Background       #D2D2FF
+    Figure Caption Text     #2E3452
+    Statistics Label Blue   #3737D8
+    Copy Button Hover       #6F6FFF
+
+
 
 Other Palettes
 -> Upcoming...
