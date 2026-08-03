@@ -1,9 +1,9 @@
 Main Colors
-    Primary Navy             #000080
-    Deep Navy                #001F3F
-    Link Blue                #0074D9
-    White                    #FFFFFF
-    Black                    #000000
+    Primary Navy            #000080
+    Deep Navy               #001F3F
+    Link Blue               #0074D9
+    White                   #FFFFFF
+    Black                   #000000
 
 
 Neon Palettes
@@ -13,6 +13,8 @@ Neon Palettes
     Neon Yellow	            #FFCC00 
     Neon Orange	            #FF6600 
     Neon Red	            #FF0066
+    Green                   #66FF33
+    Background              #041F30
 
 
 Navy Palettes (Ocean Depths)
