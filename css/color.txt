@@ -52,6 +52,23 @@ Light Theme UI Colors
     Copy Button Hover       #6F6FFF
 
 
+Night Theme UI Colors
+    Page Background         #07111F
+    Header and Footer       #020817
+    Surface Background      #0F1B2D
+    Control Surface         #16253B
+    Result Surface          #1D2A38
+    Border                  #24364F
+    Strong Border           #344861
+    Button Border           #49627F
+    Primary Text            #EAF2FF
+    Heading Highlight       #FFD84D
+    Link Blue               #7CC7FF
+    Light Navy Heading      #AFCBFF
+    Dark Text               #16191D
+    Daytime Text            #FDBA74
+    Nighttime Text          #93C5FD
+
 
 Other Palettes
 -> Upcoming...
