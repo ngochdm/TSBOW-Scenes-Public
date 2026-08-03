@@ -18,13 +18,13 @@ Neon Palettes
 
 
 Navy Palettes (Ocean Depths)
-    Deep Navy       #001F3F
-    Navy            #000080
-    Vibrant Blue    #0074D9
-    Light Blue      #7FDBFF
-    Light teal      #39CCCC
-    Cool Green      #3D9970
-    Vibrant Green   #2ECC40
+    Deep Navy               #001F3F
+    Navy                    #000080
+    Vibrant Blue            #0074D9
+    Light Blue              #7FDBFF
+    Light teal              #39CCCC
+    Cool Green              #3D9970
+    Vibrant Green           #2ECC40
 
 
 Light Colors in Figure Background
