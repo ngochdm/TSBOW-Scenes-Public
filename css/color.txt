@@ -1,6 +1,9 @@
-Main Color
-    Navy		#000080
-    White       #FFFFFF
+Main Colors
+    Primary Navy             #000080
+    Deep Navy                #001F3F
+    Link Blue                #0074D9
+    White                    #FFFFFF
+    Black                    #000000
 
 
 Neon Palettes
