@@ -463,6 +463,34 @@
                                         <option value="heavy">Heavy</option>
                                     </select>
 
+                                    <div
+                                        id="traffic-description"
+                                        class="filter-description"
+                                        role="region"
+                                        aria-label="Traffic description"
+                                        hidden
+                                    >
+                                        <p class="filter-description-text">
+                                            <strong>
+                                                Traffic density is categorized as light, moderate, or heavy according to the average maximum number of bounding boxes per frame, estimated from semi-annotated frames for each video.
+                                            </strong>
+                                        </p>
+
+                                        <dl>
+                                            <div>
+                                                <dt>Light:</dt>
+                                                <dd>Fewer than 25 bounding boxes per frame.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Moderate:</dt>
+                                                <dd>At least 25 and fewer than 50 bounding boxes per frame.</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Heavy:</dt>
+                                                <dd>More than 50 bounding boxes per frame.</dd>
+                                            </div>
+                                        </dl>
+                                    </div>
                                 </div>
 
                                 <div class="w3-center" style="margin-top: 10px; margin-bottom: 20px;">
